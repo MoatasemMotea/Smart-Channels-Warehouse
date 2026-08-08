@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor/OS
+.DS_Store
+*.log
+npm-debug.log*
+
+# Docker
+docker/data/
+
+# Uploaded files (File Security local storage — never committed)
+apps/api/uploads/

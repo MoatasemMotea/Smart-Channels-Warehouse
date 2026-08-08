@@ -1,0 +1,19 @@
+# Keep the build context small and — critically — keep local secrets and
+# installed dependencies out of the image. The Dockerfiles COPY apps/api and
+# apps/web wholesale, so without this a local .env or node_modules would be
+# baked into the layers.
+**/node_modules
+**/dist
+**/coverage
+**/.env
+**/.env.local
+**/.env.*.local
+.git
+.gitignore
+**/*.log
+**/.DS_Store
+.claude
+scratchpad
+docs
+*.md
+!apps/*/README.md
